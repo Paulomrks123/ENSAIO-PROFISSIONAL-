@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Copy of Copy of Copy of Copy of Copy of LookMatch AI: Seu Estilista Virtual",
+  "description": "Um provador virtual inteligente que usa IA para gerar looks personalizados, chiques e modernos com base na sua foto, localização e clima local. Obtenha 10 combinações únicas, cada uma visível de dois ângulos.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
